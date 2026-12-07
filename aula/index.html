@@ -859,7 +859,7 @@
   ['nueva-pass', 'nueva-pass2'].forEach(id => document.getElementById(id).addEventListener('keydown', e => { if (e.key === 'Enter') guardarNuevaClave(); }));
 
   // Panel del administrador: mismo login, otro servidor
-  const ADMIN_API_URL = 'PEGAR_ACA_URL_SCRIPT_ADMIN_PRUEBAS';
+  const ADMIN_API_URL = 'https://script.google.com/macros/s/AKfycbwyWC7SUZgDLf46nwqViyAZQKF4nsb8_yMW4qSOsR5Og5A-i85cLumXCf_NHoWvDtXq/exec';
   async function loginComoAdmin(email, password) {
     try {
       const res = await fetch(ADMIN_API_URL, {
